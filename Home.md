@@ -1,6 +1,7 @@
 # Witam w PyTechBrain!
 
-Lista metod dostępnych dla obiektu PyTechBrain:
+## Lista metod dostępnych dla obiektu PyTechBrain:
+
 `* RGB_czerwona(nasilenie)`
 
 `* RGB_zielona(nasilenie)`
